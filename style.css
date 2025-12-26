@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: black;
+  color: white;
+  overflow: hidden;
+}
+
+/* GENERAL */
+.full-screen {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity 1.5s ease;
+}
+
+.hidden-content {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* INTRO */
+#intro-section {
+  background: radial-gradient(circle, #0a0a0a, #000);
+}
+
+.warning-text {
+  font-family: 'Creepster', cursive;
+  font-size: 4rem;
+  color: crimson;
+  margin-bottom: 30px;
+  animation: flicker 2s infinite;
+}
+
+#startButton {
+  padding: 18px 50px;
+  font-size: 2rem;
+  background: transparent;
+  color: gold;
+  border: 3px solid gold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#startButton:hover {
+  background: gold;
+  color: black;
+  box-shadow: 0 0 25px gold;
+}
+
+/* GHOSTS */
+.ghost {
+  position: absolute;
+  width: 120px;
+  height: 160px;
+  background: url("ghost-image.png") no-repeat center / contain;
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+#ghost1 {
+  top: 15%;
+  left: 10%;
+}
+
+#ghost2 {
+  bottom: 15%;
+  right: 10%;
+}
+
+/* BIRTHDAY */
+#birthday-section {
+  background: radial-gradient(circle, #24002f, #000);
+  opacity: 0;
+}
+
+.birthday-greeting {
+  font-family: 'Dancing Script', cursive;
+  font-size: 4.5rem;
+  background: linear-gradient(to right, gold, hotpink);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glow 2s infinite;
+}
+
+.birthday-message {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  text-align: center;
+  max-width: 80%;
+}
+
+/* ANIMATIONS */
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 10px gold; }
+  50% { text-shadow: 0 0 30px hotpink; }
+  100% { text-shadow: 0 0 10px gold; }
+}

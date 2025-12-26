@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Mysterious Gift for Dt. Fozia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:wght@300;400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- INTRO -->
+  <section id="intro-section" class="full-screen">
+    <h1 id="warning-text" class="warning-text">Don't Touch...</h1>
+    <button id="startButton">START</button>
+
+    <div class="ghost" id="ghost1"></div>
+    <div class="ghost" id="ghost2"></div>
+
+    <!-- Horror sounds -->
+    <audio id="windSound" src="wind-sound.mp3" loop></audio>
+    <audio id="creepyMusic" src="creepy-music.mp3" loop></audio>
+  </section>
+
+  <!-- BIRTHDAY -->
+  <section id="birthday-section" class="full-screen hidden-content">
+    <h1 class="birthday-greeting">Happy Birthday Dt. Fozia 🎉</h1>
+    <p class="birthday-message">
+      Wishing you a day filled with happiness, smiles, and beautiful surprises 💛
+    </p>
+
+    <!-- Surprise sounds -->
+    <audio id="surpriseSound" src="surprise-sound.mp3"></audio>
+    <audio id="fireworksSound" src="fireworks-sound.mp3"></audio>
+    <audio id="balloonsSound" src="balloons-sound.mp3"></audio>
+    <audio id="happyMusic" src="happy-music.mp3" loop></audio>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
